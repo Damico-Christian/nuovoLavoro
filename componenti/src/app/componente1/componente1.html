@@ -1,0 +1,16 @@
+<div class="card mb-4">
+  <div class="card-header bg-primary text-white">
+    <h3>Esercizio 1: *ngIf</h3>
+  </div>
+  <div class="card-body">
+    <button class="btn btn-info" (click)="toggleMessaggio()">Mostra/Nascondi</button>
+    
+    <div *ngIf="mostraMessaggio(); else nessunMessaggio" class="mt-3">
+      <p class="alert alert-success">Ciao, {{nome()}}! Questo messaggio è visibile.</p>
+    </div>
+    
+    <ng-template #nessunMessaggio>
+      <p class="alert alert-secondary mt-3">Il messaggio è nascosto</p>
+    </ng-template>
+  </div>
+</div>
